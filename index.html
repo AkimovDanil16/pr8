@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Сторінка-резюме (CV) — Практична робота №8</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Верхня шапка (як у 7-й практичній) -->
+  <header class="top-header">
+    <div class="logo-box" aria-hidden="true">CV</div>
+    <h1>Акимов Даниїл — 22-ІСТ</h1>
+    <p class="subtitle">Сторінка-резюме (CV) · Практична робота №8</p>
+  </header>
+
+  <!-- Синя панель навігації (Flexbox + кнопка зміни теми на JS) -->
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <ul class="nav-links">
+        <li><a href="#about">Про мене</a></li>
+        <li><a href="#education">Навчання</a></li>
+        <li><a href="#skills">Навички</a></li>
+        <li><a href="#contacts">Контакти</a></li>
+      </ul>
+      <button type="button" id="theme-btn" class="nav-btn">Темна тема</button>
+    </div>
+  </nav>
+
+  <main class="container main-content">
+
+    <!-- Розділ 1: Фото та інформація про себе (CSS Grid) -->
+    <section id="about" class="section-block">
+      <h2 class="section-title">Про мене</h2>
+      <div class="about-grid">
+        <div class="photo-card">
+          <!-- Заміни photo.svg на своє фото, наприклад photo.jpg -->
+          <img id="profile-photo" src="photo.jpg" alt="Фото студента">
+        </div>
+        <div class="info-card">
+          <h3>Студент 2 курсу, група 22-ІСТ</h3>
+          <p>
+            Навчаюся у «Технічний фаховий коледж Луцького національного технічного університету»
+            за напрямом комп'ютерних систем та інформаційних технологій.
+          </p>
+          <p>
+            Вивчаю розробку програмного забезпечення, створення веб-сторінок за допомогою HTML5 та CSS3,
+            сучасні підходи до верстки (Flexbox, Grid Layout), основи JavaScript та роботу з Git і GitHub.
+          </p>
+          <ul class="quick-info">
+            <li><strong>Місто:</strong> Луцьк, Україна</li>
+            <li><strong>Напрям:</strong> Розробка програмного забезпечення / Web-розробка</li>
+            <li><strong>Мета:</strong> Розвиватися у сфері ІТ та створювати зручні веб-додатки</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Розділ 2: Досвід навчання (CSS Grid) -->
+    <section id="education" class="section-block">
+      <h2 class="section-title">Досвід навчання</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <span class="badge">2025 — 2026 (2 курс)</span>
+          <h3>ВСП «Технічний фаховий коледж ЛНТУ»</h3>
+          <p>
+            Спеціальність у сфері комп'ютерних систем та інформаційних технологій (група 22-ІСТ).
+            Вивчення дисципліни «Технології розробки програмного забезпечення», верстка макетів, JavaScript, робота з репозиторіями GitHub.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="badge">2024 — 2025 (1 курс)</span>
+          <h3>Базова підготовка з програмування</h3>
+          <p>
+            Освоєння основ алгоритмізації, синтаксису мови Python, роботи з файлами, модулями,
+            а також базових принципів графічного дизайну у Figma та Photopea.
+          </p>
+        </article>
+
+        <article class="card">
+          <span class="badge">Практичні проєкти</span>
+          <h3>Навчальні роботи з Web та Python</h3>
+          <p>
+            Створення адаптивних веб-сторінок на HTML/CSS, додавання інтерактивності на JavaScript,
+            оформлення технічної документації та захист практичних робіт.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Розділ 3: Навички (CSS Grid + Flexbox + динамічне додавання через JS) -->
+    <section id="skills" class="section-block">
+      <h2 class="section-title">Навички</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <h3>HTML, CSS та JS</h3>
+          <p>Семантична розмітка, адаптивна верстка, маніпуляції з DOM та обробка подій у JavaScript.</p>
+          <div id="skill-tags" class="skill-tags">
+            <span>HTML5</span>
+            <span>CSS3</span>
+            <span>JavaScript</span>
+            <span>Flexbox</span>
+            <span>CSS Grid</span>
+          </div>
+          <div class="add-skill">
+            <input type="text" id="skill-input" placeholder="Нова навичка...">
+            <button type="button" id="add-skill-btn">Додати</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Програмування та Git</h3>
+          <p>Написання структурованого коду, базові принципи ООП, контроль версій та публікація на GitHub.</p>
+          <div class="skill-tags">
+            <span>Python</span>
+            <span>ООП</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>VS Code</span>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Дизайн та інше</h3>
+          <p>Робота з макетами інтерфейсів, підготовка графіки для вебу, читання технічної документації.</p>
+          <div class="skill-tags">
+            <span>Figma</span>
+            <span>Photopea</span>
+            <span>Українська (вільно)</span>
+            <span>Англійська (B1)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Розділ 4: Контакти та форма зворотного зв'язку (CSS Grid + обробка на JS) -->
+    <section id="contacts" class="section-block">
+      <h2 class="section-title">Контакти</h2>
+      <div class="contacts-grid">
+        <div class="card">
+          <h3>Зв'яжіться зі мною</h3>
+          <p>Ви можете зв'язатися зі мною через електронну пошту, соціальні мережі або форму праворуч:</p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:adakimov799@gmail.com">adakimov799@gmail.com</a></li>
+            <li><strong>GitHub:</strong> <a href="https://github.com/AkimovDanil16" target="_blank" rel="noopener noreferrer">github.com/AkimovDanil16</a></li>
+            <li><strong>Telegram:</strong> <a href="https://t.me/Danjom" target="_blank" rel="noopener noreferrer">@Danjom</a></li>
+            <li><strong>Місто:</strong> м. Луцьк</li>
+          </ul>
+        </div>
+
+        <form id="contact-form" class="card contact-form" action="#" method="post">
+          <h3>Надіслати повідомлення</h3>
+          <label for="user-name">Ім'я</label>
+          <input type="text" id="user-name" name="name" placeholder="Введіть ваше ім'я" required>
+
+          <label for="user-email">Пошта</label>
+          <input type="email" id="user-email" name="email" placeholder="adakimov799@gmail.com" required>
+
+          <label for="user-msg">Повідомлення</label>
+          <textarea id="user-msg" name="message" rows="4" placeholder="Текст повідомлення..." required></textarea>
+
+          <button type="submit" class="submit-btn">Надіслати</button>
+          <p id="form-result"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Нижній футер -->
+  <footer class="footer">
+    <p>Сайт розробив: Акимов Даниїл (група 22-ІСТ) · Практична робота №8 © 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
