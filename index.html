@@ -2,31 +2,26 @@
 <html lang="uk">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Сторінка-резюме (CV) — Практична робота №8</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Сторінка-резюме (CV) — Практична робота №9</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-  <!-- Верхня шапка (як у 7-й практичній) -->
-  <header class="top-header">
-    <div class="logo-box" aria-hidden="true">CV</div>
-    <h1>Акимов Даниїл — 22-ІСТ</h1>
-    <p class="subtitle">Сторінка-резюме (CV) · Практична робота №8</p>
-  </header>
-
-  <!-- Синя панель навігації (Flexbox + кнопка зміни теми на JS) -->
-  <nav class="navbar">
-    <div class="container nav-inner">
-      <ul class="nav-links">
-        <li><a href="#about">Про мене</a></li>
-        <li><a href="#education">Навчання</a></li>
-        <li><a href="#skills">Навички</a></li>
-        <li><a href="#contacts">Контакти</a></li>
-      </ul>
-      <button type="button" id="theme-btn" class="nav-btn">Темна тема</button>
-    </div>
-  </nav>
+<nav class="navbar" aria-label="Головна навігація">
+  <div class="container nav-inner">
+    <button type="button" id="burger-btn" class="burger-btn"
+            aria-label="Відкрити або закрити меню" aria-expanded="false" aria-controls="nav-menu">
+      &#9776;
+    </button>
+    <ul id="nav-menu" class="nav-links">
+      <li><a href="#about">Про мене</a></li>
+      <li><a href="#education">Навчання</a></li>
+      <li><a href="#skills">Навички</a></li>
+      <li><a href="#contacts">Контакти</a></li>
+    </ul>
+    <button type="button" id="theme-btn" class="nav-btn">Темна тема</button>
+  </div>
+</nav>
 
   <main class="container main-content">
 

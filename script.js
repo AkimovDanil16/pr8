@@ -43,3 +43,23 @@ form.addEventListener("submit", (e) => {
   console.log("Форму відправлено від:", userName);
   form.reset();
 });
+// Мобільне меню-«бургер» (Практична робота №9)
+const burgerBtn = document.getElementById("burger-btn");
+const navMenu = document.getElementById("nav-menu");
+
+if (burgerBtn && navMenu) {
+  burgerBtn.addEventListener("click", () => {
+    const isOpen = navMenu.classList.toggle("is-open");
+    burgerBtn.setAttribute("aria-expanded", String(isOpen));
+    burgerBtn.innerHTML = isOpen ? "&times;" : "&#9776;";
+    console.log("Мобільне меню відкрито:", isOpen);
+  });
+
+  navMenu.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navMenu.classList.remove("is-open");
+      burgerBtn.setAttribute("aria-expanded", "false");
+      burgerBtn.innerHTML = "&#9776;";
+    });
+  });
+}
